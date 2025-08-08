@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es-BO">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edu Nativa</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Uncial+Antiqua&display=swap" rel="stylesheet">
+</head>
+<body>
+    <h1 class="titulo-libre">Simita akllay<br>Eiporavo ñe’ẽ<br>Aru ajlliñani</h1>
+    <h1 class="biblioteca">Yachay taqi<br>Arandukarenda<br>Ullañuta</h1>
+    <div class="language-selector">
+        <button class="lang-btn" onclick="changeLanguage('quechua')">Quechua</button>
+        <button class="lang-btn" onclick="changeLanguage('guarani')">Guaraní</button>
+        <button class="lang-btn" onclick="changeLanguage('aymara')">Aymara</button>
+    </div>
+    <div class="pdf-selector"> 
+        <a href="#" id="pdf-btn-1" class="pdf-btn" target="_blank">Abrir PDF 1</a>
+        <a href="#" id="pdf-btn-2" class="pdf-btn" target="_blank">Abrir PDF 2</a>
+        <a href="#" id="pdf-btn-3" class="pdf-btn" target="_blank">Abrir PDF 3</a>
+        <a href="#" id="pdf-btn-4" class="pdf-btn" target="_blank">Abrir PDF 4</a>
+        <a href="#" id="pdf-btn-5" class="pdf-btn" target="_blank">Abrir PDF 5</a>
+        <a href="#" id="pdf-btn-6" class="pdf-btn" target="_blank">Abrir PDF 6</a>
+    </div>
+
+    <img class="bg-image-top-left" src="imagen/nubes.png" alt="Nubes izquierda">
+    <img class="bg-image-top-right" src="imagen/nubes2.png" alt="Nubes derecha">
+    <img class="bg-image-left" src="imagen/indi.png" alt="Imagen fondo izquierda">
+    <img class="bg-image-right" src="imagen/sanmar.png" alt="Imagen fondo derecha">
+
+    <div class="chat-container">
+        <div class="chat-header">
+            <svg viewBox="0 0 24 24">
+                <circle cx="12" cy="8" r="4"/>
+                <ellipse cx="12" cy="17" rx="7" ry="5"/>
+            </svg>
+            <span>Edu Nativa</span>
+        </div>
+        <div class="chat-box" id="chat-box"></div>
+        <div class="input-container">
+            <input type="text" id="user-input" placeholder="Escribe tu mensaje...">
+            <button id="send-button">Enviar</button>
+        </div>
+    </div>
+
+    <div class="flower-container">
+        <svg viewBox="0 0 100 100" width="70" height="70">
+            <g>
+                <ellipse cx="50" cy="25" rx="15" ry="30" fill="#f78fb3" opacity="0.85" transform="rotate(0 50 50)" />
+                <ellipse cx="50" cy="25" rx="15" ry="30" fill="#f8a5c2" opacity="0.7" transform="rotate(45 50 50)" />
+                <ellipse cx="50" cy="25" rx="15" ry="30" fill="#f78fb3" opacity="0.85" transform="rotate(90 50 50)" />
+                <ellipse cx="50" cy="25" rx="15" ry="30" fill="#f8a5c2" opacity="0.7" transform="rotate(135 50 50)" />
+                <ellipse cx="50" cy="25" rx="15" ry="30" fill="#f78fb3" opacity="0.85" transform="rotate(180 50 50)" />
+                <ellipse cx="50" cy="25" rx="15" ry="30" fill="#f8a5c2" opacity="0.7" transform="rotate(225 50 50)" />
+                <ellipse cx="50" cy="25" rx="15" ry="30" fill="#f78fb3" opacity="0.85" transform="rotate(270 50 50)" />
+                <ellipse cx="50" cy="25" rx="15" ry="30" fill="#f8a5c2" opacity="0.7" transform="rotate(315 50 50)" />
+                <circle cx="50" cy="50" r="14" fill="#f5cd79" />
+            </g>
+        </svg>
+        <svg viewBox="400 0 100 100" width="750" height="70">
+    <g transform="translate(480, 0)">
+    <ellipse cx="50" cy="25" rx="15" ry="30" fill="#f78fb3" opacity="0.85" transform="rotate(0 50 50)" />
+    <ellipse cx="50" cy="25" rx="15" ry="30" fill="#f8a5c2" opacity="0.7" transform="rotate(45 50 50)" />
+    <ellipse cx="50" cy="25" rx="15" ry="30" fill="#f78fb3" opacity="0.85" transform="rotate(90 50 50)" />
+    <ellipse cx="50" cy="25" rx="15" ry="30" fill="#f8a5c2" opacity="0.7" transform="rotate(135 50 50)" />
+    <ellipse cx="50" cy="25" rx="15" ry="30" fill="#f78fb3" opacity="0.85" transform="rotate(180 50 50)" />
+    <ellipse cx="50" cy="25" rx="15" ry="30" fill="#f8a5c2" opacity="0.7" transform="rotate(225 50 50)" />
+    <ellipse cx="50" cy="25" rx="15" ry="30" fill="#f78fb3" opacity="0.85" transform="rotate(270 50 50)" />
+    <ellipse cx="50" cy="25" rx="15" ry="30" fill="#f8a5c2" opacity="0.7" transform="rotate(315 50 50)" />
+    <circle cx="50" cy="50" r="14" fill="#f5cd79" />
+    </g>
+</svg>
+    </div>
+    
+    
+
+    <script src="script.js"></script>
+</body>
+</html>
